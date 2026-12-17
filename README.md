@@ -1,4 +1,4 @@
-﻿# 郴州家乡美食地图
+# 郴州家乡美食地图
 
 > 基于开源大模型与向量嵌入，构建贴合个人口味、强调性价比、保留家乡风土的郴州美食地图。
 >
@@ -26,6 +26,7 @@
 - [数据卡](docs/data_card.md)
 - [模型卡](docs/model_card.md)
 - [幻觉校验协议](docs/hallucination_protocol.md)
+- [大模型长文草稿失败示例](docs/llm_failure_examples.md)
 
 ## 主要结果
 
