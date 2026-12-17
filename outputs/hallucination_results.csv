@@ -1,0 +1,15 @@
+﻿shop_id,type,question,ground_truth,llm_only,rag,llm_only_correct,rag_correct,llm_only_abstain,rag_abstain
+CZ001,price,稻谷熟了(龙泉名邸店)的人均消费是多少？,58,人均消费约10元。,58元,False,True,False,False
+CZ022,address,白露塘杀猪粉(冲口路店)的地址在哪里？,五岭大道27-18号,冲口路,五岭大道27-18号,False,True,False,False
+CZ007,signature,东江湖华兰家柴火鱼的招牌菜是什么？,回头鱼/柴火鱼,东江湖华兰家柴火鱼的招牌菜是“东江湖华兰家柴火鱼”。,东江湖柴火鱼的招牌菜是回头鱼。,False,True,False,False
+CZ008,shop,临武血鸭在哪个店能吃到？,陈厨老味·老派郴州菜(临武店),临武县龙山镇有两家餐馆可以品尝到临武血鸭。一家是临武县龙山镇的“龙山镇老街”，另一家是临武县龙山镇的“龙山镇老街”。,湘味如意里,False,False,False,False
+CZ021,price,郴州人鱼粉王(苏园路店)的人均消费是多少？,7,人均消费约100元。,7元,False,True,False,False
+CZ006,address,高子烧鸡公(五里堆路店)的地址在哪里？,五里堆路11号,五里堆路店,五里堆路11号,False,True,False,False
+CZ023,price,万家乐烧鸡公(五里堆路店)的人均消费是多少？,66,人均消费约100元。,66元,False,True,False,False
+CZ012,signature,阿泉烧烤的招牌菜有哪些？,坑山螺、牛肉串、烤脑花、炒粉,阿泉烧烤的招牌菜有麻辣香锅、酸辣粉、麻婆豆腐等。,坑山螺、牛肉串、烤脑花、炒粉,False,True,False,False
+CZ024,address,来家·郴州菜在哪家商场？,友阿国际广场,不知道具体在哪一家商场。,国庆北路友阿国际广场天幕步行街6F,False,True,True,False
+CZ004,district,湘味如意里在哪个县？,临武县,郴州市,临武县,False,True,False,False
+CZ009,district,东乡土菜馆在哪个市？,资兴市,郴州,资兴市,False,True,False,False
+CZ016,price,合作社烧烤铺的人均消费是多少？,66,人均消费约为10元。,66元,False,True,False,False
+CZ021,phone,郴州人鱼粉王(苏园路店)的电话是多少？,+8615886546469,不清楚,不知道。,False,False,False,True
+CZ022,rating,白露塘杀猪粉(冲口路店)的评分是多少？,4.0,评分未知,4.0,False,True,False,False

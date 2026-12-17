@@ -1,0 +1,7 @@
+{
+  "model": "BAAI/bge-small-zh-v1.5",
+  "dim": 512,
+  "docs": 24,
+  "normalized": true,
+  "query_prefix": "为这个句子生成表示以用于检索相关文章："
+}

@@ -1,0 +1,9 @@
+{
+  "n": 14,
+  "llm_only_accuracy": 0.0,
+  "rag_accuracy": 0.8571428571428571,
+  "llm_only_hallucination_rate": 0.9285714285714286,
+  "rag_hallucination_rate": 0.07142857142857142,
+  "llm_only_abstention_rate": 0.07142857142857142,
+  "rag_abstention_rate": 0.07142857142857142
+}
