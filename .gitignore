@@ -1,0 +1,24 @@
+﻿# Python / venv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Models and caches (large files, not redistributed)
+models/
+.cache/
+
+# Map tile cache (re-downloaded by src/map_builder.py)
+outputs/tiles/
+lo_profile/
+
+# Temporary render directories
+.dsh-office-*/
+pip-*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

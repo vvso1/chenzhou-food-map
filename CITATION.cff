@@ -1,0 +1,15 @@
+﻿cff-version: 1.2.0
+message: "如果使用本仓库的数据或代码，请引用本项目。"
+title: "基于开源大模型构建贴合个人口味、高性价比的家乡美食地图——以湖南郴州为例"
+authors:
+  - name: "Course Project"
+year: 2026
+version: "1.0.0"
+keywords:
+  - 郴州
+  - 美食地图
+  - 向量嵌入
+  - 开源大模型
+  - 推荐系统
+  - 幻觉校验
+license: "MIT"
